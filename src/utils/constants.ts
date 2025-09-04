@@ -1,0 +1,1 @@
+export type AppScreen = 'welcome' | 'profile' | 'clothing' | 'tryon' | 'home';
